@@ -16,6 +16,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="nav-link active">Home</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#problem-solving" class="nav-link">Problem Solving</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
@@ -38,7 +39,7 @@
             maintainable code, and solving real-world problems.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="assets/Kavana_DR_Resume.pdf" download>Download Resume</a>
+            <a class="btn btn-primary resume-download" href="assets/Kavana_DR().pdf" download>Download Resume</a>
             <a class="btn btn-secondary" href="#projects">View Projects</a>
             <a class="btn btn-ghost" href="#contact">Contact Me</a>
           </div>
@@ -55,11 +56,15 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="section-kicker">Portfolio Highlights</p>
-          <h2>Featured Projects</h2>
+          <h2>Projects</h2>
         </div>
+
+        <h3 class="projects-section-title reveal">Featured Projects</h3>
         <div class="projects-grid">
           <article class="project-card reveal">
-            <div class="project-preview project-preview-a">ASD ML</div>
+            <div class="project-preview">
+              <img src="assets/images/project-asd.svg" alt="Autism spectrum disorder detection project preview">
+            </div>
             <div class="project-body">
               <h3>Autism Spectrum Disorder Detection</h3>
               <p>Built an ML pipeline for early ASD prediction with feature engineering, outlier handling, and model comparison.</p>
@@ -67,14 +72,16 @@
                 <span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>Data Science</span>
               </div>
               <div class="project-actions">
-                <a href="https://asd-detection-demo.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://autism-spectrum-disorder-screening-app.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
                 <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
               </div>
             </div>
           </article>
 
           <article class="project-card reveal">
-            <div class="project-preview project-preview-b">CEP</div>
+            <div class="project-preview">
+              <img src="assets/images/project-conference.svg" alt="Conference expense planner project preview">
+            </div>
             <div class="project-body">
               <h3>Conference Expense Planner</h3>
               <p>Created a responsive React interface to track event planning budgets and simplify collaboration workflows.</p>
@@ -83,25 +90,100 @@
               </div>
               <div class="project-actions">
                 <a href="https://conference-expense-planner.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
-                <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+                <a href="https://github.com/Kavana-DR/ConferenceEventPlanner" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
               </div>
             </div>
           </article>
 
           <article class="project-card reveal">
-            <div class="project-preview project-preview-c">TS</div>
+            <div class="project-preview">
+              <img src="assets/images/project-task.svg" alt="Task scheduler project preview">
+            </div>
             <div class="project-body">
-              <h3>Task Scheduler</h3>
-              <p>Developed a Django task manager with authentication, CRUD operations, and a structured MySQL backend.</p>
+              <h3>Expense tracker-MERN</h3>
+              <p>Developed a full-stack MERN Expense Tracker with JWT authentication, expense filtering, charts, CSV export, and deployed on Render & Vercel.</p>
               <div class="tags">
-                <span>Django</span><span>MySQL</span><span>Python</span><span>HTML/CSS</span>
+                <span>MongoDB</span><span>React.js</span><span>Express.js</span><span>Node.js</span>
               </div>
               <div class="project-actions">
-                <a href="https://task-scheduler-app.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
-                <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+                <a href="https://expense-tracker-mern-liard.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/Kavana-DR/expense-tracker-mern" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
               </div>
             </div>
           </article>
+        </div>
+
+        <h3 class="projects-section-title reveal">Other Projects</h3>
+        <div class="other-projects-grid">
+          <article class="mini-project-card reveal">
+            <h4>Weather Dashboard</h4>
+            <p>HTML, CSS, JavaScript, API Integration</p>
+            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="mini-project-card reveal">
+            <h4>Expense Tracker</h4>
+            <p>Java, JDBC, MySQL</p>
+            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="mini-project-card reveal">
+            <h4>Student Result Analyzer</h4>
+            <p>Python, Pandas, Matplotlib</p>
+            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="mini-project-card reveal">
+            <h4>Notes App</h4>
+            <p>React, Local Storage, CSS</p>
+            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="mini-project-card reveal">
+            <h4>Quiz Application</h4>
+            <p>JavaScript, DOM, JSON</p>
+            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+          <article class="mini-project-card reveal">
+            <h4>To-Do API Service</h4>
+            <p>Django REST Framework, SQLite</p>
+            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </article>
+        </div>
+
+        <div class="projects-cta reveal">
+          <a href="https://github.com/Kavana-DR?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View More Projects on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem-solving" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Coding Practice</p>
+          <h2><span class="leetcode-icon" aria-hidden="true">⌁</span> Problem Solving</h2>
+        </div>
+        <p class="problem-solving-description reveal">
+          Solved 100+ Data Structures and Algorithms problems on LeetCode using Java, focusing on arrays, binary search, hashing, and sliding window techniques.
+        </p>
+
+        <div class="problem-solving-grid">
+          <article class="problem-card reveal">
+            <h3>Problems Solved</h3>
+            <p>100+</p>
+          </article>
+          <article class="problem-card reveal">
+            <h3>Platform</h3>
+            <p>LeetCode</p>
+          </article>
+          <article class="problem-card reveal">
+            <h3>Primary Language</h3>
+            <p>Java</p>
+          </article>
+          <article class="problem-card reveal">
+            <h3>Key Topics</h3>
+            <p>Arrays, Hashing, Binary Search, Sliding Window</p>
+          </article>
+        </div>
+
+        <div class="problem-solving-actions reveal">
+          <a href="https://leetcode.com/u/Kavana_DR/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View LeetCode Profile</a>
         </div>
       </div>
     </section>
@@ -165,6 +247,7 @@
       <div class="footer-links">
         <a href="#home">Home</a>
         <a href="#projects">Projects</a>
+        <a href="#problem-solving">Problem Solving</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </div>

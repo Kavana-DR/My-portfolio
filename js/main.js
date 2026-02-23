@@ -1,4 +1,5 @@
 ﻿const PortfolioApp = (() => {
+  const RESUME_PATH = "assets/Kavana_DR().pdf";
   const sections = [...document.querySelectorAll("main section")];
   const navLinks = [...document.querySelectorAll(".nav-link")];
   const revealItems = [...document.querySelectorAll(".reveal")];
@@ -6,6 +7,7 @@
   const typedSkillsElement = document.getElementById("typedSkills");
   const contactForm = document.getElementById("contactForm");
   const formNote = document.getElementById("formNote");
+  const resumeLinks = [...document.querySelectorAll(".resume-download")];
 
   const typingWords = [
     "scalable Java backends",
@@ -36,8 +38,10 @@
   const initSmoothScroll = () => {
     navLinks.forEach((link) => {
       link.addEventListener("click", (event) => {
+        const href = link.getAttribute("href") || "";
+        if (!href.startsWith("#")) return;
         event.preventDefault();
-        const target = document.querySelector(link.getAttribute("href"));
+        const target = document.querySelector(href);
         target?.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
@@ -118,6 +122,36 @@
     });
   };
 
+  const initResumeDownload = async () => {
+    if (resumeLinks.length === 0) return;
+
+    resumeLinks.forEach((link) => {
+      link.setAttribute("href", RESUME_PATH);
+      link.setAttribute("download", "");
+      link.classList.remove("is-disabled");
+      if (link.textContent.trim().toLowerCase() === "resume coming soon") {
+        link.textContent = "Download Resume";
+      }
+    });
+
+    try {
+      const response = await fetch(RESUME_PATH, { method: "HEAD" });
+      if (response.ok) return;
+    } catch (error) {
+      // ignore and apply fallback below
+    }
+
+    resumeLinks.forEach((link) => {
+      link.classList.add("is-disabled");
+      link.removeAttribute("download");
+      link.setAttribute("href", "#contact");
+      link.setAttribute("title", `Add ${RESUME_PATH} to enable download`);
+      if (link.textContent.trim().toLowerCase() === "download resume") {
+        link.textContent = "Resume Coming Soon";
+      }
+    });
+  };
+
   const init = () => {
     initTheme();
     initSmoothScroll();
@@ -125,6 +159,7 @@
     initReveal();
     initTyping();
     initContactForm();
+    initResumeDownload();
   };
 
   return { init };

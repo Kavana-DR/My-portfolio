@@ -109,6 +109,10 @@ a {
   background: rgba(77, 163, 255, 0.14);
 }
 
+.resume-link {
+  border: 1px solid var(--border);
+}
+
 .theme-toggle {
   border: 1px solid var(--border);
   background: transparent;
@@ -270,10 +274,17 @@ a {
   font-size: clamp(1.6rem, 2.8vw, 2.3rem);
 }
 
+.projects-section-title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.25rem;
+  margin: 0.2rem 0 1rem;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
   gap: 1.3rem;
+  margin-bottom: 2rem;
 }
 
 .project-card {
@@ -291,25 +302,15 @@ a {
 }
 
 .project-preview {
-  min-height: 130px;
-  display: grid;
-  place-items: center;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 1.6rem;
-  font-weight: 700;
-  color: white;
+  min-height: 170px;
+  background: #0b1020;
 }
 
-.project-preview-a {
-  background: linear-gradient(120deg, #0071ff, #00c6ff);
-}
-
-.project-preview-b {
-  background: linear-gradient(120deg, #8e2de2, #4a00e0);
-}
-
-.project-preview-c {
-  background: linear-gradient(120deg, #f12711, #f5af19);
+.project-preview img {
+  width: 100%;
+  height: 100%;
+  min-height: 170px;
+  object-fit: cover;
 }
 
 .project-body {
@@ -343,6 +344,112 @@ a {
   display: flex;
   gap: 0.6rem;
   margin-top: 1rem;
+}
+
+.other-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.9rem;
+}
+
+.mini-project-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.mini-project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+  border-color: rgba(77, 163, 255, 0.65);
+}
+
+.mini-project-card h4 {
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+}
+
+.mini-project-card p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.mini-project-card a {
+  color: var(--primary-2);
+  font-weight: 700;
+}
+
+.mini-project-card a:hover {
+  color: var(--primary);
+}
+
+.projects-cta {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.problem-solving-description {
+  color: var(--muted);
+  max-width: 80ch;
+  margin-bottom: 1.2rem;
+}
+
+.leetcode-icon {
+  display: inline-flex;
+  width: 1.6rem;
+  height: 1.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  margin-right: 0.35rem;
+  color: #fff;
+  background: linear-gradient(120deg, #f89f1b, #ffcf52);
+  box-shadow: 0 8px 20px rgba(248, 159, 27, 0.35);
+}
+
+.problem-solving-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.9rem;
+}
+
+.problem-card {
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(77, 163, 255, 0.65);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.36);
+}
+
+.problem-card h3 {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.problem-card p {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.problem-solving-actions {
+  margin-top: 1.2rem;
 }
 
 .skills-grid {
@@ -456,6 +563,11 @@ a {
   font-size: 0.9rem;
 }
 
+.resume-download.is-disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
 .site-footer {
   padding: 2.1rem 0 2.5rem;
   border-top: 1px solid var(--border);
@@ -529,8 +641,13 @@ a {
   }
 
   .hero-actions,
-  .project-actions {
+  .project-actions,
+  .projects-cta {
     flex-direction: column;
+  }
+
+  .problem-solving-actions .btn {
+    width: 100%;
   }
 
   .btn {
