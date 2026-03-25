@@ -557,10 +557,26 @@ a {
   border-color: rgba(77, 163, 255, 0.7);
 }
 
+.contact-form button.is-loading {
+  opacity: 0.75;
+  cursor: wait;
+}
+
+.contact-honeypot {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
+}
+
 .form-note {
   min-height: 1.3rem;
   color: var(--primary-2);
   font-size: 0.9rem;
+}
+
+.form-note.is-error {
+  color: #ff8a8a;
 }
 
 .resume-download.is-disabled {

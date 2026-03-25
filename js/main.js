@@ -117,8 +117,54 @@
   const initContactForm = () => {
     contactForm?.addEventListener("submit", (event) => {
       event.preventDefault();
-      formNote.textContent = "Thank you. Your message is noted. I will get back to you soon.";
-      contactForm.reset();
+
+      const submitButton = contactForm.querySelector('button[type="submit"]');
+      const submitUrl = contactForm.getAttribute("action");
+
+      if (!submitButton || !submitUrl || !formNote) return;
+
+      const setFormNote = (message, isError = false) => {
+        formNote.textContent = message;
+        formNote.classList.toggle("is-error", isError);
+      };
+
+      const submitForm = async () => {
+        submitButton.disabled = true;
+        submitButton.classList.add("is-loading");
+        submitButton.textContent = "Sending...";
+        setFormNote("Sending your message...");
+
+        try {
+          const response = await fetch(submitUrl, {
+            method: "POST",
+            headers: {
+              Accept: "application/json"
+            },
+            body: new FormData(contactForm)
+          });
+
+          if (!response.ok) {
+            throw new Error("Form submission failed");
+          }
+
+          const result = await response.json();
+
+          if (result.success !== "true") {
+            throw new Error(result.message || "Unexpected response from form service");
+          }
+
+          setFormNote("Message sent successfully. Please check your Gmail inbox for the activation email if this is the first submission.");
+          contactForm.reset();
+        } catch (error) {
+          setFormNote("Message could not be sent right now. Please try again in a moment or email me directly at kavanadr45@gmail.com.", true);
+        } finally {
+          submitButton.disabled = false;
+          submitButton.classList.remove("is-loading");
+          submitButton.textContent = "Send Message";
+        }
+      };
+
+      submitForm();
     });
   };
 

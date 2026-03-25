@@ -83,14 +83,15 @@
               <img src="assets/images/project-conference.svg" alt="Conference expense planner project preview">
             </div>
             <div class="project-body">
-              <h3>Conference Expense Planner</h3>
-              <p>Created a responsive React interface to track event planning budgets and simplify collaboration workflows.</p>
+              <h3>Placement-readiness-platform</h3>
+              <p>Built a React-based placement readiness platform with resume parsing, JD analysis, ATS/readiness scoring, job matching, and reactive dashboard updates using a localStorage + event-driven architecture.
+</p>
               <div class="tags">
                 <span>React</span><span>JavaScript</span><span>CSS</span><span>GitHub</span>
               </div>
               <div class="project-actions">
-                <a href="https://conference-expense-planner.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
-                <a href="https://github.com/Kavana-DR/ConferenceEventPlanner" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
+                <a href="https://placement-readiness-platform-e7tz77fv7-kavana-d-rs-projects.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">Live Demo</a>
+                <a href="https://github.com/Kavana-DR/placement-readiness-platform" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub</a>
               </div>
             </div>
           </article>
@@ -116,14 +117,14 @@
         <h3 class="projects-section-title reveal">Other Projects</h3>
         <div class="other-projects-grid">
           <article class="mini-project-card reveal">
-            <h4>Weather Dashboard</h4>
-            <p>HTML, CSS, JavaScript, API Integration</p>
-            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <h4>Conference Expense Planner</h4>
+            <p>React, CSS, JavaScript, GitHub</p>
+            <a href="https://github.com/Kavana-DR/ConferenceEventPlanner" target="_blank" rel="noopener noreferrer">GitHub</a>
           </article>
           <article class="mini-project-card reveal">
-            <h4>Expense Tracker</h4>
-            <p>Java, JDBC, MySQL</p>
-            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <h4>Task-Schedular</h4>
+            <p>React, Django, MySQL</p>
+            <a href="https://github.com/Kavana-DR/Task-Schedular-using-Django-and-MySQL" target="_blank" rel="noopener noreferrer">GitHub</a>
           </article>
           <article class="mini-project-card reveal">
             <h4>Student Result Analyzer</h4>
@@ -131,19 +132,14 @@
             <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
           </article>
           <article class="mini-project-card reveal">
-            <h4>Notes App</h4>
+            <h4>Movie App-Cinemax</h4>
             <p>React, Local Storage, CSS</p>
-            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/Kavana-DR/movies-app" target="_blank" rel="noopener noreferrer">GitHub</a>
           </article>
           <article class="mini-project-card reveal">
-            <h4>Quiz Application</h4>
+            <h4>Quick Dictionary</h4>
             <p>JavaScript, DOM, JSON</p>
-            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </article>
-          <article class="mini-project-card reveal">
-            <h4>To-Do API Service</h4>
-            <p>Django REST Framework, SQLite</p>
-            <a href="https://github.com/Kavana-DR" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://github.com/Kavana-DR/QuickDictionary-Java" target="_blank" rel="noopener noreferrer">GitHub</a>
           </article>
         </div>
 
@@ -222,13 +218,22 @@
             <a href="tel:+918050463458" class="contact-card"><strong>Phone</strong><span>+91 8050463458</span></a>
           </div>
 
-          <form id="contactForm" class="contact-form reveal">
+          <form
+            id="contactForm"
+            class="contact-form reveal"
+            action="https://formsubmit.co/ajax/kavanadr45@gmail.com"
+            method="POST"
+          >
             <label for="name">Name</label>
             <input id="name" name="name" type="text" required>
             <label for="email">Email</label>
             <input id="email" name="email" type="email" required>
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" required></textarea>
+            <input type="hidden" name="_subject" value="New portfolio contact message">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" class="contact-honeypot" tabindex="-1" autocomplete="off">
             <button type="submit" class="btn btn-primary">Send Message</button>
             <p class="form-note" id="formNote" aria-live="polite"></p>
           </form>
